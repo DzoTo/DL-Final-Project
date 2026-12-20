@@ -1,0 +1,22 @@
+# original full-resolution photos: kept locally (shown at defense), not pushed (978 MB)
+raw-dataset/
+.idea/
+__pycache__/
+*.pyc
+.venv/
+review/
+
+# personal checklist (kept local)
+TASKS.md
+
+# downloaded training images (not ours to republish; manifests/splits are committed instead)
+data/web/
+
+# credentials: never commit
+kaggle.json
+.env
+
+# trained model weights (large, can be recreated)
+checkpoints/
+*.pt
+*.pth
