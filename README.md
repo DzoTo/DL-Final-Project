@@ -186,20 +186,4 @@ data/
   leakage_check.csv       near-duplicate checks
 runs/                     one folder per training run (config, log, predictions)
 results/                  numbers and figures from analysis.ipynb
-report/                   report (PDF + Word source), slides, report figures
 ```
-
-## Report and slides
-
-`report/report.pdf` (2 pages) and `report/slides.pptx` / `report/slides.pdf` (5 slides, speaker notes in the
-.pptx). Editable source of the report: `report/report.docx`.
-
-## AI use
-
-I used Claude (Anthropic) as an AI assistant throughout the project. It helped me generate the code for the scripts
-and the analysis notebook, pre-filled the per-photo condition labels of my test set, which I then checked and
-corrected, and helped draft the documentation, the report and the slides. Every step was discussed with the
-assistant before it was done, and I reviewed all of its work; the decisions (data sources, cleaning rules, splits,
-experiments, models, thresholds) were mine. I took all test photos, collected the tangerine training photos, ran
-all training and checked the results. I also tried to generate synthetic training images with Gemini, but could not
-finish them for all classes because of the usage limit, so no synthetic data was used.
