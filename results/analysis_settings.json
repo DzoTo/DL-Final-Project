@@ -1,0 +1,25 @@
+{
+  "run_folder": "runs/exp3_web/resnet18_seed2",
+  "model": "resnet18",
+  "rule_model": "Exp 3 ResNet-18 run with the highest web-val macro-F1",
+  "temperature": 1.77,
+  "rule_temperature": "lowest NLL on web-val, T in 0.50..5.00 step 0.01",
+  "threshold": 0.63,
+  "rule_threshold": "lowest threshold with web-val accuracy >= 0.90 on answered photos",
+  "ece_bins": 15,
+  "ece": {
+    "val_before": 0.1222,
+    "val_after": 0.0656,
+    "phone_before": 0.2838,
+    "phone_after": 0.1284
+  },
+  "web_val": {
+    "coverage": 0.7676,
+    "accuracy": 0.9014
+  },
+  "phone": {
+    "coverage": 0.5103,
+    "accuracy": 0.6069,
+    "accuracy_answering_all": 0.5133
+  }
+}

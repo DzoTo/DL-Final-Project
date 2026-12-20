@@ -1,0 +1,20 @@
+{
+  "experiment": "exp1_baseline",
+  "model": "resnet18",
+  "seed": 2,
+  "epochs": 10,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "loss": "cross-entropy",
+  "image_size": 100,
+  "augmentation": "none",
+  "best_epoch": 6,
+  "best_val_macro_f1": 0.97382,
+  "train_images": 4982,
+  "val_images": 1479,
+  "phone_images": 339,
+  "minutes": 2.3,
+  "device": "cuda",
+  "torch_version": "2.3.1+cu118"
+}

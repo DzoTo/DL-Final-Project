@@ -8,6 +8,10 @@ review/
 
 # personal checklist (kept local)
 TASKS.md
+DEFENSE_QUESTIONS.md
+RESULTS_HISTORY.md
+EXPERIMENT_LOG.md
+docs_private/
 
 # downloaded training images (not ours to republish; manifests/splits are committed instead)
 data/web/
@@ -20,3 +24,5 @@ kaggle.json
 checkpoints/
 *.pt
 *.pth
+.ipynb_checkpoints/
+~$*

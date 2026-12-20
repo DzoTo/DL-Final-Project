@@ -1,0 +1,23 @@
+{
+  "experiment": "exp3_web",
+  "model": "resnet18",
+  "seed": 3,
+  "epochs": 10,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "loss": "cross-entropy",
+  "image_size": 100,
+  "augmentation": "Compose(\n    RandomResizedCrop(size=(100, 100), scale=(0.6, 1.0), ratio=(0.8, 1.25), interpolation=bilinear, antialias=True)\n    RandomAffine(degrees=[-30.0, 30.0], translate=(0.15, 0.15), scale=(0.4, 1.0), fill=(255, 255, 255))\n    RandomHorizontalFlip(p=0.5)\n    ColorJitter(brightness=(0.6, 1.4), contrast=(0.6, 1.4), saturation=(0.7, 1.3), hue=(-0.03, 0.03))\n)",
+  "web_photos": true,
+  "web_repeat": 5,
+  "val_set": "data/splits/web_val.csv",
+  "best_epoch": 9,
+  "best_val_macro_f1": 0.81608,
+  "train_images": 7147,
+  "val_images": 185,
+  "phone_images": 339,
+  "minutes": 4.6,
+  "device": "cuda",
+  "torch_version": "2.3.1+cu118"
+}

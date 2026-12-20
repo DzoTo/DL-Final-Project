@@ -1,0 +1,10 @@
+test,experiment,model,estimate,ci_low,ci_high
+resnet18_minus_scratch_phone,exp1_baseline,both,-0.0275,-0.0445,-0.0101
+resnet18_minus_scratch_phone,exp2_augment,both,0.0391,0.009,0.0696
+resnet18_minus_scratch_phone,exp3_web,both,0.3034,0.2495,0.3548
+domain_drop_val_minus_phone,exp1_baseline,scratch,0.8105,0.7906,0.8307
+domain_drop_val_minus_phone,exp1_baseline,resnet18,0.926,0.9139,0.9384
+domain_drop_val_minus_phone,exp2_augment,scratch,0.6166,0.5876,0.6472
+domain_drop_val_minus_phone,exp2_augment,resnet18,0.7797,0.7541,0.8072
+domain_drop_val_minus_phone,exp3_web,scratch,0.2511,0.1847,0.3118
+domain_drop_val_minus_phone,exp3_web,resnet18,0.2914,0.2272,0.3509

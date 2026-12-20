@@ -1,0 +1,18 @@
+image_id,cause,explanation
+kiwi_015,1. background shortcut (bench),brown wooden slats -> banana; 19 of 25 bench photos are predicted banana
+lemon_017,1. background shortcut (bench),same bench; yellow lemon called banana with 0.99 confidence
+grape_034,1. background shortcut (bench),dark grapes on the bench still called banana
+pomegranate_013,1. background shortcut (bench),red pomegranate on the bench called banana
+pear_006,2. look-alike: pear vs apple,red-blushed round pear; the model uses colour more than shape
+pear_010,2. look-alike: pear vs apple,red-green pear in hand looks like an apple
+pear_004,2. look-alike: pear vs apple,several red-yellow pears with flash on dark cloth
+orange_013,3. look-alike: round orange fruits,orange vs tangerine: same colour; size is not visible at 100x100
+tangerine_010,3. look-alike: round orange fruits,tangerine in hand called persimmon
+persimmon_012,3. look-alike: round orange fruits,persimmon called tangerine
+orange_002,3. look-alike: round orange fruits,two oranges on a plate called persimmon
+grape_048,4. crowded shop scene / packaging,box full of green grapes with pink paper; no single fruit shape
+kiwi_025,4. crowded shop scene / packaging,kiwis in a net with red labels -> pomegranate (red colour)
+pomegranate_020,4. crowded shop scene / packaging,many pomegranates in a crate with black net -> persimmon
+lemon_026,4. crowded shop scene / packaging,lemons in a shiny plastic bag with stickers -> persimmon
+grape_026,5. small object / unusual view,a few loose grape berries in a hand (training grapes are bunches)
+orange_018,5. small object / unusual view,small orange far away on snow; mostly white background

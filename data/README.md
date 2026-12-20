@@ -2,7 +2,7 @@
 
 339 photos of 10 fruit classes, all taken by me with my phone (Redmi Note 8 Pro) on 2026-12-19 and 2026-12-20.
 This folder is the **test set only**. It is never used for training, model selection, threshold choice
-or temperature fitting; those use the web-image validation split.
+or temperature fitting; those use the validation splits in `data/splits/`.
 
 Rebuild everything from the originals and the hand labels:
 
