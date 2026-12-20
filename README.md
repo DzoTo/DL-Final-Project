@@ -88,9 +88,6 @@ shop scenes and packaging, small fruit or unusual views.
 (2) augmentation alone does not close the gap; (3) temperature and threshold chosen on validation do not
 transfer to my photos (60.7% instead of 90% accuracy at the chosen threshold).
 
-Details: [`RESULTS_HISTORY.md`](RESULTS_HISTORY.md) (results of every experiment, written in order),
-[`EXPERIMENT_LOG.md`](EXPERIMENT_LOG.md) (problems, fixes and decisions, with rejected alternatives).
-
 ## Deviations from the plan
 
 - **Experiments 2 and 3 were added** after Experiment 1 failed on the phone photos. Each was planned in
@@ -190,8 +187,6 @@ data/
 runs/                     one folder per training run (config, log, predictions)
 results/                  numbers and figures from analysis.ipynb
 report/                   report (PDF + Word source), slides, report figures
-RESULTS_HISTORY.md        plan and results of every experiment, in order
-EXPERIMENT_LOG.md         problems, fixes and decisions
 ```
 
 ## Report and slides
